@@ -1,8 +1,11 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+jest.mock('./components/Particle', () => () => null);
+jest.mock('./components/ScrollToTop', () => () => null);
+
+test('renders the portfolio home heading', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  const heading = screen.getByRole('heading', { name: /i'm ramesh sakhare/i });
+  expect(heading).toBeInTheDocument();
 });

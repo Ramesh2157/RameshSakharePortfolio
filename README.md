@@ -1,63 +1,18 @@
-<h2 align="center">
-  Portfolio Website - v1.0<br/>
-  <a href="https://rameshsakhareportfolio.netlify.app/" target="_blank">Ramesh Sakhare</a>
-</h2>
-<div align="center">
-  <img alt="Demo" src="./Images/readme-img2.png" />
-</div>
+# Ramesh Sakhare Portfolio
 
-<br/>
+Personal portfolio covering my full-stack development experience, professional and personal projects, and résumé.
 
-<center>
+[Live portfolio](https://rameshsakhareportfolio.netlify.app/)
 
-</center>
+The site uses React, React Router, React-Bootstrap, and Create React App.
 
+## Run locally
 
-## TL;DR
+```sh
+npm ci --legacy-peer-deps
+npm start
+```
 
-You can fork this repo to modify and make changes of your own. Please give me proper credit by linking back to [Ramesh](https://rameshsakhareportfolio.netlify.app/). Thanks!
+Open [localhost:3000](http://localhost:3000). Use `npm run build` to create the production bundle in `build/`.
 
-## Built With
-
-My personal portfolio <a href="https://rameshsakhareportfolio.netlify.app/" target="_blank">Ramesh</a> which features some of my github projects as well as my resume and technical skills.<br/>
-
-This project was built using these technologies.
-
-- Angular
-- Node.js
-- Express.js
-- CSS3
-- VsCode
-- Netlify
-
-## Features
-
-**📖 Multi-Page Layout**
-
-**🎨 Styled with React-Bootstrap and Css with easy to customize colors**
-
-**📱 Fully Responsive**
-
-## Getting Started
-
-Clone down this repository. You will need `node.js` and `git` installed globally on your machine.
-
-## 🛠 Installation and Setup Instructions
-
-1. Installation: `npm install`
-
-2. In the project directory, you can run: `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-The page will reload if you make edits.
-
-## Usage Instructions
-
-Open the project folder and Navigate to `/src/components/`. <br/>
-You will find all the components used and you can edit your information accordingly.
-
-### Show your support
-
-Give a ⭐ if you like this website!
-
+Portfolio content is in `src/components/`. The résumé preview and download both use `src/Assets/Ramesh_Sakhare_Resume.pdf`.

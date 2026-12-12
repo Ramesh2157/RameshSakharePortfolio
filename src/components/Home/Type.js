@@ -5,14 +5,7 @@ function Type() {
   return (
     <Typewriter
       options={{
-        strings: [
-          "Software Developer",
-          "MEAN Stack Developer",
-          "MERN Stack Developer",
-          "Full Stack Developer",
-          "Freelancer",
-          "Open Source Contributor",
-        ],
+        strings: ["Software Developer", "Full Stack Developer", "Angular Developer"],
         autoStart: true,
         loop: true,
         deleteSpeed: 50,
